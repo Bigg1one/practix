@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AutoSalonCatalog/AutoSalonCatalog.csproj" />
+  <Project Path="FlowerBoutique/FlowerBoutique.csproj" />
+</Solution>
